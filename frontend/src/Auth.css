@@ -1,0 +1,78 @@
+.auth-container {
+  width: 100%;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f5f7ff;
+  padding: 35px 20px;
+  box-sizing: border-box;
+}
+
+.auth-container form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.auth-container input {
+  width: 220px;
+  padding: 12px 15px;
+  border: 1px solid #c7c9e8;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: #222;
+}
+
+.auth-container input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.auth-container button[type="submit"] {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-container button[type="submit"]:hover {
+  background: #3730a3;
+}
+
+.auth-container p {
+  margin: 18px 0 8px;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: #374151;
+}
+
+.auth-container .switch-btn {
+  border: none;
+  background: transparent;
+  color: #4f46e5;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-container .switch-btn:hover {
+  color: #3730a3;
+  text-decoration: underline;
+}.auth-box h2 {
+  color: #4f46e5;
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 25px;
+}
